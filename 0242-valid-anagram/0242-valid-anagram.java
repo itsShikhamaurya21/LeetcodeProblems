@@ -9,8 +9,7 @@ class Solution {
         //     if(arr1[i]!=arr2[i]) return false;
         // }
         // return true;
-        HashMap<Character,Integer> map=new HashMap<>();
-
+        HashMap<Character,Integer> map =new HashMap<>();
         for(int i=0;i<str1.length();i++){
             char ch=str1.charAt(i);
             if(map.containsKey(ch)){
@@ -20,11 +19,17 @@ class Solution {
                 map.put(ch,1);
             }
         }
+
         for(int i=0;i<str2.length();i++){
             char ch=str2.charAt(i);
-            if(!map.containsKey(ch)) return false;
+            if(!map.containsKey(ch)){
+                return false;
+
+            }
             map.put(ch,map.get(ch)-1);
-            if(map.get(ch)==0) map.remove(ch); //cleanup
+            if(map.get(ch)==0){
+                map.remove(ch);
+            }
         }
         return map.isEmpty();
     }
