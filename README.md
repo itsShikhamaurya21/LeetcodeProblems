@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0011-container-with-most-water) |
 | [1927-sum-game](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1927-sum-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
 |  |
 | ------- |
@@ -216,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Number Theory
 |  |
