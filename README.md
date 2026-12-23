@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0485-max-consecutive-ones) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0836-rectangle-overlap) |
 | [1927-sum-game](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1927-sum-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -186,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
@@ -193,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2089-find-target-indices-after-sorting-array) |
