@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0836-rectangle-overlap) |
 | [1927-sum-game](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1927-sum-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -294,4 +295,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
