@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
