@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1480-running-sum-of-1d-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2104-sum-of-subarray-ranges) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
@@ -236,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3591-check-if-any-element-has-prime-frequency) |
