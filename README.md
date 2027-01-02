@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0520-detect-capital) |
 | [0796-rotate-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/0796-rotate-string) |
 | [1189-maximum-number-of-balloons](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsShikhamaurya21/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
